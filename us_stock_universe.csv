@@ -1,0 +1,1502 @@
+ticker,index,sector
+A,S&P 500,Health Care
+AA,S&P 400,Materials
+AAL,S&P 400,Industrials
+AAMI,S&P 600,Financials
+AAON,S&P 400,Industrials
+AAP,S&P 600,Consumer Discretionary
+AAPL,S&P 500,Information Technology
+AAT,S&P 600,Real Estate
+ABBV,S&P 500,Health Care
+ABCB,S&P 600,Financials
+ABG,S&P 600,Consumer Discretionary
+ABM,S&P 600,Industrials
+ABNB,S&P 500,Consumer Discretionary
+ABR,S&P 600,Financials
+ABT,S&P 500,Health Care
+ACA,S&P 600,Industrials
+ACAD,S&P 600,Health Care
+ACGL,S&P 500,Financials
+ACHC,S&P 600,Health Care
+ACI,S&P 400,Consumer Staples
+ACIW,S&P 600,Information Technology
+ACLS,S&P 600,Information Technology
+ACM,S&P 400,Industrials
+ACMR,S&P 600,Information Technology
+ACN,S&P 500,Information Technology
+ACT,S&P 600,Financials
+ADAM,S&P 600,Real Estate
+ADBE,S&P 500,Information Technology
+ADC,S&P 400,Real Estate
+ADEA,S&P 600,Information Technology
+ADI,S&P 500,Information Technology
+ADIG,S&P 600,Information Technology
+ADM,S&P 500,Consumer Staples
+ADMA,S&P 600,Health Care
+ADNT,S&P 600,Consumer Discretionary
+ADP,S&P 500,Industrials
+ADSK,S&P 500,Information Technology
+ADT,S&P 600,Consumer Discretionary
+ADUS,S&P 600,Health Care
+AEE,S&P 500,Utilities
+AEIS,S&P 400,Information Technology
+AEO,S&P 600,Consumer Discretionary
+AEP,S&P 500,Utilities
+AES,S&P 500,Utilities
+AESI,S&P 600,Energy
+AFG,S&P 400,Financials
+AFL,S&P 500,Financials
+AGCO,S&P 400,Industrials
+AGNC,S&P 400,Financials
+AGNT,S&P 600,Real Estate
+AGO,S&P 600,Financials
+AGX,S&P 600,Industrials
+AGYS,S&P 600,Information Technology
+AHCO,S&P 600,Health Care
+AHR,S&P 400,Real Estate
+AIG,S&P 500,Financials
+AIN,S&P 600,Industrials
+AIR,S&P 600,Industrials
+AIT,S&P 400,Industrials
+AIZ,S&P 500,Financials
+AJG,S&P 500,Financials
+AKAM,S&P 500,Information Technology
+AKR,S&P 600,Real Estate
+ALB,S&P 500,Materials
+ALG,S&P 600,Industrials
+ALGM,S&P 400,Information Technology
+ALGN,S&P 500,Health Care
+ALGT,S&P 600,Industrials
+ALHC,S&P 600,Health Care
+ALK,S&P 400,Industrials
+ALKS,S&P 600,Health Care
+ALL,S&P 500,Financials
+ALLE,S&P 500,Industrials
+ALLY,S&P 400,Financials
+ALRM,S&P 600,Financials
+ALSN,S&P 400,Industrials
+ALV,S&P 400,Consumer Discretionary
+AM,S&P 400,Energy
+AMAT,S&P 500,Information Technology
+AMCR,S&P 500,Materials
+AMD,S&P 500,Information Technology
+AME,S&P 500,Industrials
+AMG,S&P 400,Financials
+AMGN,S&P 500,Health Care
+AMH,S&P 400,Real Estate
+AMKR,S&P 400,Information Technology
+AMN,S&P 600,Health Care
+AMP,S&P 500,Financials
+AMPH,S&P 600,Health Care
+AMR,S&P 600,Materials
+AMRX,S&P 600,Health Care
+AMSF,S&P 600,Financials
+AMT,S&P 500,Real Estate
+AMTM,S&P 600,Industrials
+AMZN,S&P 500,Consumer Discretionary
+AN,S&P 400,Consumer Discretionary
+ANDE,S&P 600,Consumer Staples
+ANET,S&P 500,Information Technology
+ANF,S&P 400,Consumer Discretionary
+ANIP,S&P 600,Health Care
+AON,S&P 500,Financials
+AORT,S&P 600,Health Care
+AOS,S&P 500,Industrials
+AOSL,S&P 600,Information Technology
+APA,S&P 500,Energy
+APAM,S&P 600,Financials
+APD,S&P 500,Materials
+APG,S&P 400,Industrials
+APH,S&P 500,Information Technology
+APLE,S&P 600,Real Estate
+APO,S&P 500,Financials
+APOG,S&P 600,Industrials
+APP,S&P 500,Communication Services
+APPF,S&P 400,Information Technology
+APTV,S&P 500,Consumer Discretionary
+AR,S&P 400,Energy
+ARCB,S&P 600,Industrials
+ARE,S&P 500,Real Estate
+ARES,S&P 500,Financials
+ARLO,S&P 600,Information Technology
+ARMK,S&P 400,Consumer Discretionary
+AROC,S&P 600,Energy
+ARR,S&P 600,Real Estate
+ARW,S&P 400,Information Technology
+ARWR,S&P 400,Health Care
+ASB,S&P 400,Financials
+ASH,S&P 400,Materials
+ASO,S&P 600,Consumer Discretionary
+ASTE,S&P 600,Industrials
+ASTH,S&P 600,Health Care
+ATEN,S&P 600,Information Technology
+ATI,S&P 400,Industrials
+ATMU,S&P 600,Industrials
+ATO,S&P 500,Utilities
+ATR,S&P 400,Materials
+AUB,S&P 600,Financials
+AVA,S&P 600,Utilities
+AVAV,S&P 400,Industrials
+AVGO,S&P 500,Information Technology
+AVNT,S&P 400,Materials
+AVT,S&P 400,Information Technology
+AVTR,S&P 400,Health Care
+AVY,S&P 500,Materials
+AWI,S&P 600,Industrials
+AWK,S&P 500,Utilities
+AWR,S&P 600,Utilities
+AX,S&P 600,Financials
+AXON,S&P 500,Industrials
+AXP,S&P 500,Financials
+AXTA,S&P 400,Materials
+AYI,S&P 400,Industrials
+AZO,S&P 500,Consumer Discretionary
+AZTA,S&P 600,Health Care
+AZZ,S&P 600,Industrials
+BA,S&P 500,Industrials
+BAC,S&P 500,Financials
+BAH,S&P 400,Industrials
+BALL,S&P 500,Materials
+BANC,S&P 600,Financials
+BANF,S&P 600,Financials
+BANR,S&P 600,Financials
+BAX,S&P 500,Health Care
+BBT,S&P 600,Financials
+BBWI,S&P 400,Consumer Discretionary
+BBY,S&P 500,Consumer Discretionary
+BC,S&P 400,Consumer Discretionary
+BCC,S&P 600,Industrials
+BCO,S&P 400,Industrials
+BCPC,S&P 600,Materials
+BDC,S&P 400,Information Technology
+BDX,S&P 500,Health Care
+BE,S&P 500,Industrials
+BEN,S&P 500,Financials
+BF-B,S&P 500,Consumer Staples
+BFAM,S&P 600,Consumer Discretionary
+BFH,S&P 600,Financials
+BFS,S&P 600,Real Estate
+BG,S&P 500,Consumer Staples
+BGC,S&P 600,Financials
+BHE,S&P 600,Information Technology
+BHF,S&P 400,Financials
+BIIB,S&P 500,Health Care
+BILL,S&P 400,Information Technology
+BIO,S&P 400,Health Care
+BJ,S&P 400,Consumer Staples
+BJRI,S&P 600,Consumer Discretionary
+BKE,S&P 600,Consumer Discretionary
+BKNG,S&P 500,Consumer Discretionary
+BKR,S&P 500,Energy
+BKU,S&P 600,Financials
+BL,S&P 600,Information Technology
+BLFS,S&P 600,Health Care
+BLK,S&P 500,Financials
+BLKB,S&P 600,Information Technology
+BMI,S&P 600,Information Technology
+BMRN,S&P 400,Health Care
+BMY,S&P 500,Health Care
+BNL,S&P 600,Real Estate
+BNY,S&P 500,Financials
+BOH,S&P 600,Financials
+BOOT,S&P 600,Consumer Discretionary
+BOX,S&P 600,Information Technology
+BR,S&P 500,Industrials
+BRC,S&P 600,Industrials
+BRK-B,S&P 500,Financials
+BRKR,S&P 400,Health Care
+BRO,S&P 500,Financials
+BROS,S&P 400,Consumer Discretionary
+BRX,S&P 400,Real Estate
+BSX,S&P 500,Health Care
+BSY,S&P 400,Information Technology
+BTSG,S&P 400,Health Care
+BTU,S&P 600,Energy
+BURL,S&P 400,Consumer Discretionary
+BWA,S&P 400,Consumer Discretionary
+BWXT,S&P 400,Industrials
+BX,S&P 500,Financials
+BXMT,S&P 600,Financials
+BXP,S&P 500,Real Estate
+BYD,S&P 400,Consumer Discretionary
+C,S&P 500,Financials
+CACC,S&P 600,Financials
+CACI,S&P 400,Industrials
+CAG,S&P 600,Consumer Staples
+CAH,S&P 500,Health Care
+CAKE,S&P 600,Consumer Discretionary
+CALM,S&P 600,Consumer Staples
+CALX,S&P 600,Information Technology
+CALY,S&P 600,Consumer Discretionary
+CAR,S&P 400,Industrials
+CARG,S&P 600,Communication Services
+CARR,S&P 500,Industrials
+CART,S&P 400,Consumer Staples
+CASH,S&P 600,Financials
+CASY,S&P 500,Consumer Staples
+CAT,S&P 500,Industrials
+CATY,S&P 600,Financials
+CAVA,S&P 400,Consumer Discretionary
+CB,S&P 500,Financials
+CBOE,S&P 500,Financials
+CBRE,S&P 500,Real Estate
+CBRL,S&P 600,Consumer Discretionary
+CBSH,S&P 400,Financials
+CBT,S&P 400,Materials
+CBU,S&P 600,Financials
+CC,S&P 600,Materials
+CCI,S&P 500,Real Estate
+CCK,S&P 400,Materials
+CCL,S&P 500,Consumer Discretionary
+CCOI,S&P 600,Communication Services
+CCS,S&P 600,Consumer Discretionary
+CDE,S&P 400,Materials
+CDNS,S&P 500,Information Technology
+CDP,S&P 400,Real Estate
+CDW,S&P 500,Information Technology
+CE,S&P 600,Materials
+CEG,S&P 500,Utilities
+CELH,S&P 400,Consumer Staples
+CENT,S&P 600,Consumer Staples
+CENTA,S&P 600,Consumer Staples
+CENX,S&P 600,Materials
+CERT,S&P 600,Health Care
+CF,S&P 500,Materials
+CFFN,S&P 600,Financials
+CFG,S&P 500,Financials
+CFR,S&P 400,Financials
+CG,S&P 400,Financials
+CGNX,S&P 400,Information Technology
+CHCO,S&P 600,Financials
+CHD,S&P 500,Consumer Staples
+CHDN,S&P 400,Consumer Discretionary
+CHE,S&P 400,Health Care
+CHEF,S&P 600,Consumer Staples
+CHH,S&P 400,Consumer Discretionary
+CHRD,S&P 400,Energy
+CHRW,S&P 500,Industrials
+CHTR,S&P 500,Communication Services
+CHWY,S&P 400,Consumer Discretionary
+CHYM,S&P 400,Financials
+CI,S&P 500,Health Care
+CIEN,S&P 500,Information Technology
+CINF,S&P 500,Financials
+CL,S&P 500,Consumer Staples
+CLF,S&P 400,Materials
+CLH,S&P 400,Industrials
+CLSK,S&P 600,Information Technology
+CLX,S&P 500,Consumer Staples
+CMC,S&P 400,Materials
+CMCSA,S&P 500,Communication Services
+CME,S&P 500,Financials
+CMG,S&P 500,Consumer Discretionary
+CMI,S&P 500,Industrials
+CMS,S&P 500,Utilities
+CNC,S&P 500,Health Care
+CNH,S&P 400,Industrials
+CNK,S&P 600,Communication Services
+CNM,S&P 400,Industrials
+CNMD,S&P 600,Health Care
+CNO,S&P 400,Financials
+CNP,S&P 500,Utilities
+CNR,S&P 600,Energy
+CNS,S&P 600,Financials
+CNX,S&P 400,Energy
+CNXC,S&P 600,Industrials
+CNXN,S&P 600,Information Technology
+COCO,S&P 600,Consumer Staples
+COF,S&P 500,Financials
+COHR,S&P 500,Information Technology
+COHU,S&P 600,Information Technology
+COIN,S&P 500,Financials
+COKE,S&P 400,Consumer Staples
+COLB,S&P 400,Financials
+COLL,S&P 600,Health Care
+COLM,S&P 400,Consumer Discretionary
+CON,S&P 600,Health Care
+COO,S&P 500,Health Care
+COP,S&P 500,Energy
+COR,S&P 500,Health Care
+CORT,S&P 400,Health Care
+COST,S&P 500,Consumer Staples
+COTY,S&P 600,Consumer Staples
+CPAY,S&P 500,Financials
+CPB,S&P 600,Consumer Staples
+CPF,S&P 600,Financials
+CPK,S&P 600,Utilities
+CPRT,S&P 500,Industrials
+CPT,S&P 500,Real Estate
+CR,S&P 400,Industrials
+CRBG,S&P 400,Financials
+CRC,S&P 600,Energy
+CRGY,S&P 600,Energy
+CRH,S&P 500,Materials
+CRI,S&P 600,Consumer Discretionary
+CRK,S&P 600,Energy
+CRL,S&P 500,Health Care
+CRM,S&P 500,Information Technology
+CROX,S&P 400,Consumer Discretionary
+CRS,S&P 400,Industrials
+CRSR,S&P 600,Information Technology
+CRUS,S&P 400,Information Technology
+CRVL,S&P 600,Health Care
+CRWD,S&P 500,Information Technology
+CSCO,S&P 500,Information Technology
+CSGP,S&P 500,Real Estate
+CSL,S&P 400,Industrials
+CSR,S&P 600,Real Estate
+CSW,S&P 600,Industrials
+CSX,S&P 500,Industrials
+CTAS,S&P 500,Industrials
+CTRE,S&P 400,Real Estate
+CTS,S&P 600,Information Technology
+CTSH,S&P 500,Information Technology
+CTVA,S&P 400,Materials
+CUBE,S&P 400,Real Estate
+CUBI,S&P 600,Financials
+CURB,S&P 600,Real Estate
+CUZ,S&P 400,Real Estate
+CVBF,S&P 600,Financials
+CVCO,S&P 600,Consumer Discretionary
+CVI,S&P 600,Energy
+CVLT,S&P 400,Information Technology
+CVNA,S&P 500,Consumer Discretionary
+CVS,S&P 500,Health Care
+CVSA,S&P 600,Consumer Discretionary
+CVX,S&P 500,Energy
+CW,S&P 400,Industrials
+CWEN,S&P 600,Utilities
+CWEN-A,S&P 600,Utilities
+CWK,S&P 600,Real Estate
+CWST,S&P 600,Industrials
+CWT,S&P 600,Utilities
+CXM,S&P 600,Information Technology
+CXT,S&P 400,Information Technology
+CXW,S&P 600,Industrials
+CYTK,S&P 400,Health Care
+CZR,S&P 600,Consumer Discretionary
+D,S&P 500,Utilities
+DAL,S&P 500,Industrials
+DAN,S&P 600,Consumer Discretionary
+DAR,S&P 400,Consumer Staples
+DASH,S&P 500,Consumer Discretionary
+DAVE,S&P 600,Financials
+DBD,S&P 600,Information Technology
+DBX,S&P 400,Information Technology
+DCH,S&P 600,Consumer Discretionary
+DCI,S&P 400,Industrials
+DCOM,S&P 600,Financials
+DD,S&P 500,Industrials
+DDOG,S&P 500,Information Technology
+DE,S&P 500,Industrials
+DEA,S&P 600,Real Estate
+DECK,S&P 500,Consumer Discretionary
+DEI,S&P 600,Real Estate
+DELL,S&P 500,Information Technology
+DFH,S&P 600,Consumer Discretionary
+DFIN,S&P 600,Financials
+DG,S&P 500,Consumer Staples
+DGII,S&P 600,Information Technology
+DGX,S&P 500,Health Care
+DHI,S&P 500,Consumer Discretionary
+DHR,S&P 500,Health Care
+DINO,S&P 400,Energy
+DIOD,S&P 600,Information Technology
+DIS,S&P 500,Communication Services
+DKS,S&P 400,Consumer Discretionary
+DLB,S&P 400,Information Technology
+DLR,S&P 500,Real Estate
+DLTR,S&P 500,Consumer Staples
+DLX,S&P 600,Industrials
+DMC,S&P 600,Consumer Staples
+DNOW,S&P 600,Industrials
+DOC,S&P 500,Real Estate
+DOCN,S&P 400,Information Technology
+DOCS,S&P 400,Health Care
+DOCU,S&P 400,Information Technology
+DORM,S&P 600,Consumer Discretionary
+DOV,S&P 500,Industrials
+DOW,S&P 500,Materials
+DPZ,S&P 500,Consumer Discretionary
+DRH,S&P 600,Real Estate
+DRI,S&P 500,Consumer Discretionary
+DT,S&P 400,Information Technology
+DTE,S&P 500,Utilities
+DTM,S&P 400,Energy
+DUK,S&P 500,Utilities
+DUOL,S&P 400,Consumer Discretionary
+DV,S&P 600,Communication Services
+DVA,S&P 500,Health Care
+DVN,S&P 500,Energy
+DXC,S&P 600,Information Technology
+DXCM,S&P 500,Health Care
+DXPE,S&P 600,Industrials
+DY,S&P 400,Industrials
+EAT,S&P 400,Consumer Discretionary
+EBAY,S&P 500,Consumer Discretionary
+EBC,S&P 600,Financials
+ECG,S&P 600,Industrials
+ECHO,S&P 500,Communication Services
+ECL,S&P 500,Materials
+ECPG,S&P 600,Financials
+ED,S&P 500,Utilities
+EEFT,S&P 400,Financials
+EFC,S&P 600,Financials
+EFOR,S&P 600,Information Technology
+EFX,S&P 500,Industrials
+EG,S&P 500,Financials
+EGBN,S&P 600,Financials
+EGP,S&P 400,Real Estate
+EHC,S&P 400,Health Care
+EIG,S&P 600,Financials
+EIX,S&P 500,Utilities
+EL,S&P 500,Consumer Staples
+ELAN,S&P 400,Health Care
+ELF,S&P 400,Consumer Staples
+ELS,S&P 400,Real Estate
+ELV,S&P 500,Health Care
+EME,S&P 500,Industrials
+EMN,S&P 600,Materials
+EMR,S&P 500,Industrials
+ENOV,S&P 600,Health Care
+ENPH,S&P 600,Information Technology
+ENR,S&P 600,Consumer Staples
+ENS,S&P 400,Industrials
+ENSG,S&P 400,Health Care
+ENTG,S&P 400,Information Technology
+ENVA,S&P 600,Financials
+EOG,S&P 500,Energy
+EPAC,S&P 600,Industrials
+EPAM,S&P 600,Information Technology
+EPC,S&P 600,Consumer Staples
+EPR,S&P 400,Real Estate
+EPRT,S&P 600,Real Estate
+EQH,S&P 400,Financials
+EQIX,S&P 500,Real Estate
+EQT,S&P 500,Energy
+ERIE,S&P 500,Financials
+ES,S&P 500,Utilities
+ESAB,S&P 400,Industrials
+ESE,S&P 600,Industrials
+ESI,S&P 600,Materials
+ESNT,S&P 400,Financials
+ESS,S&P 500,Real Estate
+ETN,S&P 500,Industrials
+ETR,S&P 500,Utilities
+ETSY,S&P 600,Consumer Discretionary
+EVR,S&P 400,Financials
+EVRG,S&P 500,Utilities
+EVTC,S&P 600,Financials
+EW,S&P 500,Health Care
+EWBC,S&P 400,Financials
+EXC,S&P 500,Utilities
+EXE,S&P 500,Energy
+EXEL,S&P 400,Health Care
+EXLS,S&P 400,Industrials
+EXP,S&P 400,Materials
+EXPD,S&P 500,Industrials
+EXPE,S&P 500,Consumer Discretionary
+EXPO,S&P 400,Industrials
+EXR,S&P 500,Real Estate
+EXTR,S&P 600,Information Technology
+EYE,S&P 600,Consumer Discretionary
+EZPW,S&P 600,Financials
+F,S&P 500,Consumer Discretionary
+FA,S&P 600,Industrials
+FAF,S&P 400,Financials
+FANG,S&P 500,Energy
+FAST,S&P 500,Industrials
+FBIN,S&P 400,Industrials
+FBK,S&P 600,Financials
+FBNC,S&P 600,Financials
+FBP,S&P 600,Financials
+FBRT,S&P 600,Real Estate
+FCF,S&P 600,Financials
+FCFS,S&P 400,Financials
+FCN,S&P 400,Industrials
+FCPT,S&P 600,Real Estate
+FCX,S&P 500,Materials
+FDS,S&P 500,Financials
+FDX,S&P 500,Industrials
+FDXF,S&P 500,Industrials
+FE,S&P 500,Utilities
+FELE,S&P 600,Industrials
+FERG,S&P 500,Industrials
+FFBC,S&P 600,Financials
+FFIN,S&P 400,Financials
+FFIV,S&P 500,Information Technology
+FG,S&P 600,Financials
+FHB,S&P 600,Financials
+FHI,S&P 400,Financials
+FHN,S&P 400,Financials
+FIBK,S&P 600,Financials
+FICO,S&P 500,Information Technology
+FIS,S&P 500,Financials
+FISV,S&P 500,Financials
+FITB,S&P 500,Financials
+FIVE,S&P 400,Consumer Discretionary
+FIVN,S&P 600,Information Technology
+FIX,S&P 500,Industrials
+FIZZ,S&P 600,Consumer Staples
+FLEX,S&P 500,Information Technology
+FLG,S&P 400,Financials
+FLO,S&P 600,Consumer Staples
+FLR,S&P 400,Industrials
+FLS,S&P 400,Industrials
+FMC,S&P 600,Materials
+FN,S&P 400,Information Technology
+FNB,S&P 400,Financials
+FND,S&P 400,Consumer Discretionary
+FNF,S&P 400,Financials
+FORM,S&P 400,Information Technology
+FOUR,S&P 400,Financials
+FOX,S&P 500,Communication Services
+FOXA,S&P 500,Communication Services
+FOXF,S&P 600,Consumer Discretionary
+FR,S&P 400,Real Estate
+FRPT,S&P 600,Consumer Staples
+FRT,S&P 500,Real Estate
+FSLR,S&P 500,Information Technology
+FSS,S&P 600,Industrials
+FTDR,S&P 600,Consumer Discretionary
+FTI,S&P 400,Energy
+FTNT,S&P 500,Information Technology
+FTRE,S&P 600,Health Care
+FTV,S&P 500,Industrials
+FUL,S&P 600,Materials
+FULT,S&P 600,Financials
+FUN,S&P 600,Consumer Discretionary
+G,S&P 400,Industrials
+GAP,S&P 400,Consumer Discretionary
+GATX,S&P 400,Industrials
+GBCI,S&P 400,Financials
+GBX,S&P 600,Industrials
+GD,S&P 500,Industrials
+GDDY,S&P 500,Information Technology
+GE,S&P 500,Industrials
+GEF,S&P 400,Materials
+GEHC,S&P 500,Health Care
+GEN,S&P 500,Information Technology
+GEO,S&P 600,Industrials
+GEV,S&P 500,Industrials
+GFF,S&P 600,Industrials
+GGG,S&P 400,Industrials
+GHC,S&P 400,Consumer Discretionary
+GIII,S&P 600,Consumer Discretionary
+GILD,S&P 500,Health Care
+GIS,S&P 500,Consumer Staples
+GKOS,S&P 400,Health Care
+GL,S&P 500,Financials
+GLPI,S&P 400,Real Estate
+GLW,S&P 500,Information Technology
+GM,S&P 500,Consumer Discretionary
+GME,S&P 400,Consumer Discretionary
+GMED,S&P 400,Health Care
+GNL,S&P 600,Real Estate
+GNRC,S&P 500,Industrials
+GNTX,S&P 400,Consumer Discretionary
+GNW,S&P 600,Financials
+GO,S&P 600,Consumer Staples
+GOLF,S&P 600,Consumer Discretionary
+GOOG,S&P 500,Communication Services
+GOOGL,S&P 500,Communication Services
+GPC,S&P 500,Consumer Discretionary
+GPI,S&P 600,Consumer Discretionary
+GPK,S&P 400,Materials
+GPN,S&P 500,Financials
+GPOR,S&P 600,Energy
+GRBK,S&P 600,Consumer Discretionary
+GRMN,S&P 500,Consumer Discretionary
+GS,S&P 500,Financials
+GSHD,S&P 600,Financials
+GT,S&P 600,Consumer Discretionary
+GTES,S&P 600,Industrials
+GTM,S&P 600,Communication Services
+GTY,S&P 600,Real Estate
+GVA,S&P 600,Industrials
+GWRE,S&P 400,Information Technology
+GWW,S&P 500,Industrials
+GXO,S&P 400,Industrials
+H,S&P 400,Consumer Discretionary
+HAE,S&P 400,Health Care
+HAFC,S&P 600,Financials
+HAL,S&P 500,Energy
+HALO,S&P 400,Health Care
+HAS,S&P 500,Consumer Discretionary
+HASI,S&P 600,Financials
+HAYW,S&P 600,Industrials
+HBAN,S&P 500,Financials
+HCA,S&P 500,Health Care
+HCC,S&P 600,Materials
+HCI,S&P 600,Financials
+HCSG,S&P 600,Industrials
+HD,S&P 500,Consumer Discretionary
+HE,S&P 600,Utilities
+HFWA,S&P 600,Financials
+HGV,S&P 400,Consumer Discretionary
+HIG,S&P 500,Financials
+HII,S&P 500,Industrials
+HIMS,S&P 400,Health Care
+HIW,S&P 600,Real Estate
+HL,S&P 400,Materials
+HLI,S&P 400,Financials
+HLIT,S&P 600,Information Technology
+HLNE,S&P 400,Financials
+HLT,S&P 500,Consumer Discretionary
+HLX,S&P 600,Energy
+HMN,S&P 600,Financials
+HNI,S&P 600,Industrials
+HOG,S&P 400,Consumer Discretionary
+HOMB,S&P 400,Financials
+HON,S&P 500,Industrials
+HONA,S&P 500,Industrials
+HOOD,S&P 500,Financials
+HOPE,S&P 600,Financials
+HP,S&P 600,Energy
+HPE,S&P 500,Information Technology
+HPQ,S&P 500,Information Technology
+HQY,S&P 400,Health Care
+HR,S&P 400,Real Estate
+HRB,S&P 400,Consumer Discretionary
+HRL,S&P 500,Consumer Staples
+HRMY,S&P 600,Health Care
+HSIC,S&P 500,Health Care
+HST,S&P 500,Real Estate
+HSTM,S&P 600,Health Care
+HSY,S&P 500,Consumer Staples
+HTH,S&P 600,Financials
+HTLD,S&P 600,Industrials
+HTO,S&P 600,Utilities
+HUBB,S&P 500,Industrials
+HUBG,S&P 600,Industrials
+HUBS,S&P 400,Information Technology
+HUM,S&P 500,Health Care
+HWC,S&P 400,Financials
+HWKN,S&P 600,Materials
+HWM,S&P 500,Industrials
+HXL,S&P 400,Industrials
+HZN,S&P 400,Utilities
+HZO,S&P 600,Consumer Discretionary
+IART,S&P 600,Health Care
+IBKR,S&P 500,Financials
+IBM,S&P 500,Information Technology
+IBOC,S&P 400,Financials
+IBP,S&P 600,Consumer Discretionary
+ICE,S&P 500,Financials
+ICHR,S&P 600,Information Technology
+ICUI,S&P 600,Health Care
+IDA,S&P 400,Utilities
+IDCC,S&P 400,Information Technology
+IDXX,S&P 500,Health Care
+IESC,S&P 400,Industrials
+IEX,S&P 500,Industrials
+IFF,S&P 500,Materials
+IIPR,S&P 600,Real Estate
+ILMN,S&P 500,Health Care
+INCY,S&P 500,Health Care
+INDB,S&P 600,Financials
+INDV,S&P 600,Health Care
+INGR,S&P 400,Consumer Staples
+INSP,S&P 600,Health Care
+INSW,S&P 600,Energy
+INTC,S&P 500,Information Technology
+INTU,S&P 500,Information Technology
+INVA,S&P 600,Health Care
+INVH,S&P 500,Real Estate
+INVX,S&P 600,Energy
+IOSP,S&P 600,Materials
+IP,S&P 500,Materials
+IPAR,S&P 600,Consumer Staples
+IPGP,S&P 400,Information Technology
+IQV,S&P 500,Health Care
+IR,S&P 500,Industrials
+IRDM,S&P 600,Communication Services
+IRM,S&P 500,Real Estate
+IRT,S&P 400,Real Estate
+ISRG,S&P 500,Health Care
+IT,S&P 500,Information Technology
+ITGR,S&P 600,Health Care
+ITRI,S&P 600,Information Technology
+ITT,S&P 400,Industrials
+ITW,S&P 500,Industrials
+IVT,S&P 600,Real Estate
+IVZ,S&P 500,Financials
+J,S&P 500,Industrials
+JAZZ,S&P 400,Health Care
+JBGS,S&P 600,Real Estate
+JBHT,S&P 500,Industrials
+JBL,S&P 500,Information Technology
+JBLU,S&P 600,Industrials
+JBSS,S&P 600,Consumer Staples
+JBTM,S&P 600,Industrials
+JCI,S&P 500,Industrials
+JEF,S&P 400,Financials
+JHX,S&P 400,Materials
+JJSF,S&P 600,Consumer Staples
+JKHY,S&P 500,Financials
+JLL,S&P 400,Real Estate
+JNJ,S&P 500,Health Care
+JOE,S&P 600,Real Estate
+JPM,S&P 500,Financials
+JXN,S&P 600,Financials
+KAI,S&P 600,Industrials
+KALU,S&P 600,Materials
+KBH,S&P 400,Consumer Discretionary
+KBR,S&P 400,Industrials
+KD,S&P 400,Information Technology
+KDP,S&P 500,Consumer Staples
+KEX,S&P 400,Industrials
+KEY,S&P 500,Financials
+KEYS,S&P 500,Information Technology
+KFY,S&P 600,Industrials
+KGS,S&P 600,Energy
+KHC,S&P 500,Consumer Staples
+KIM,S&P 500,Real Estate
+KKR,S&P 500,Financials
+KLAC,S&P 500,Information Technology
+KLIC,S&P 600,Information Technology
+KMB,S&P 500,Consumer Staples
+KMI,S&P 500,Energy
+KMPR,S&P 600,Financials
+KMT,S&P 600,Industrials
+KMX,S&P 600,Consumer Discretionary
+KN,S&P 600,Information Technology
+KNF,S&P 400,Materials
+KNSL,S&P 400,Financials
+KNTK,S&P 600,Energy
+KNX,S&P 400,Industrials
+KO,S&P 500,Consumer Staples
+KOP,S&P 600,Materials
+KR,S&P 500,Consumer Staples
+KRC,S&P 400,Real Estate
+KRG,S&P 400,Real Estate
+KRMN,S&P 600,Industrials
+KRYS,S&P 400,Health Care
+KSS,S&P 600,Consumer Discretionary
+KTB,S&P 600,Consumer Discretionary
+KTOS,S&P 400,Industrials
+KWR,S&P 600,Materials
+L,S&P 500,Financials
+LAD,S&P 400,Consumer Discretionary
+LAMR,S&P 400,Real Estate
+LAUR,S&P 600,Consumer Discretionary
+LAZ,S&P 600,Financials
+LBRT,S&P 600,Energy
+LCII,S&P 600,Consumer Discretionary
+LDOS,S&P 500,Industrials
+LEA,S&P 400,Consumer Discretionary
+LECO,S&P 400,Industrials
+LEG,S&P 600,Consumer Discretionary
+LEN,S&P 500,Consumer Discretionary
+LEU,S&P 600,Energy
+LFST,S&P 600,Health Care
+LFUS,S&P 400,Information Technology
+LGIH,S&P 600,Consumer Discretionary
+LGND,S&P 600,Health Care
+LH,S&P 500,Health Care
+LHX,S&P 500,Industrials
+LIF,S&P 600,Information Technology
+LII,S&P 500,Industrials
+LIN,S&P 500,Materials
+LITE,S&P 500,Information Technology
+LIVN,S&P 400,Health Care
+LKFN,S&P 600,Financials
+LKQ,S&P 600,Consumer Discretionary
+LLY,S&P 500,Health Care
+LMAT,S&P 600,Health Care
+LMT,S&P 500,Industrials
+LNC,S&P 600,Financials
+LNN,S&P 600,Materials
+LNT,S&P 500,Utilities
+LNTH,S&P 400,Health Care
+LOPE,S&P 400,Consumer Discretionary
+LOW,S&P 500,Consumer Discretionary
+LPG,S&P 600,Energy
+LPX,S&P 400,Industrials
+LQDA,S&P 600,Health Care
+LQDT,S&P 600,Industrials
+LRCX,S&P 500,Information Technology
+LRN,S&P 600,Consumer Discretionary
+LSCC,S&P 400,Information Technology
+LSTR,S&P 400,Industrials
+LTC,S&P 600,Real Estate
+LTH,S&P 600,Consumer Discretionary
+LULU,S&P 500,Consumer Discretionary
+LUMN,S&P 600,Communication Services
+LUV,S&P 500,Industrials
+LVS,S&P 500,Consumer Discretionary
+LW,S&P 600,Consumer Staples
+LXP,S&P 600,Real Estate
+LYB,S&P 500,Materials
+LYFT,S&P 600,Industrials
+LYV,S&P 500,Communication Services
+LZ,S&P 600,Industrials
+LZB,S&P 600,Consumer Discretionary
+M,S&P 400,Consumer Discretionary
+MA,S&P 500,Financials
+MAA,S&P 500,Real Estate
+MAC,S&P 600,Real Estate
+MAN,S&P 600,Industrials
+MANH,S&P 400,Information Technology
+MAR,S&P 500,Consumer Discretionary
+MARA,S&P 600,Information Technology
+MAS,S&P 500,Industrials
+MAT,S&P 400,Consumer Discretionary
+MATW,S&P 600,Consumer Discretionary
+MATX,S&P 600,Industrials
+MBC,S&P 600,Industrials
+MBGL,S&P 600,Industrials
+MBIN,S&P 600,Financials
+MC,S&P 600,Financials
+MCD,S&P 500,Consumer Discretionary
+MCHP,S&P 500,Information Technology
+MCK,S&P 500,Health Care
+MCO,S&P 500,Financials
+MCRI,S&P 600,Consumer Discretionary
+MCY,S&P 600,Financials
+MD,S&P 600,Health Care
+MDLZ,S&P 500,Consumer Staples
+MDT,S&P 500,Health Care
+MDU,S&P 600,Utilities
+MEDP,S&P 400,Health Care
+MET,S&P 500,Financials
+META,S&P 500,Communication Services
+MFP,S&P 600,Industrials
+MGEE,S&P 600,Utilities
+MGM,S&P 500,Consumer Discretionary
+MGY,S&P 600,Energy
+MHK,S&P 600,Consumer Discretionary
+MHO,S&P 600,Consumer Discretionary
+MIDD,S&P 400,Industrials
+MIR,S&P 600,Information Technology
+MKC,S&P 500,Consumer Staples
+MKSI,S&P 400,Information Technology
+MKTX,S&P 600,Financials
+MLI,S&P 400,Industrials
+MLKN,S&P 600,Industrials
+MLM,S&P 500,Materials
+MMI,S&P 600,Real Estate
+MMM,S&P 500,Industrials
+MMS,S&P 400,Industrials
+MMSI,S&P 600,Health Care
+MNST,S&P 500,Consumer Staples
+MO,S&P 500,Consumer Staples
+MOG-A,S&P 400,Industrials
+MOH,S&P 400,Health Care
+MORN,S&P 400,Financials
+MOS,S&P 500,Materials
+MP,S&P 400,Materials
+MPC,S&P 500,Energy
+MPT,S&P 600,Real Estate
+MPWR,S&P 500,Information Technology
+MRCY,S&P 600,Industrials
+MRK,S&P 500,Health Care
+MRNA,S&P 500,Health Care
+MRP,S&P 600,Real Estate
+MRSH,S&P 500,Financials
+MRTN,S&P 600,Industrials
+MRVL,S&P 500,Information Technology
+MS,S&P 500,Financials
+MSA,S&P 400,Industrials
+MSCI,S&P 500,Financials
+MSEX,S&P 600,Utilities
+MSFT,S&P 500,Information Technology
+MSGK,S&P 600,Communication Services
+MSI,S&P 500,Information Technology
+MSM,S&P 400,Industrials
+MTB,S&P 500,Financials
+MTCH,S&P 600,Communication Services
+MTD,S&P 500,Health Care
+MTDR,S&P 400,Energy
+MTG,S&P 400,Financials
+MTH,S&P 600,Consumer Discretionary
+MTN,S&P 400,Consumer Discretionary
+MTRN,S&P 600,Materials
+MTSI,S&P 400,Information Technology
+MTUS,S&P 600,Materials
+MTX,S&P 600,Materials
+MTZ,S&P 400,Industrials
+MU,S&P 500,Information Technology
+MUR,S&P 400,Energy
+MUSA,S&P 400,Consumer Discretionary
+MWA,S&P 600,Industrials
+MXL,S&P 600,Information Technology
+MYRG,S&P 600,Industrials
+MZTI,S&P 400,Consumer Staples
+NABL,S&P 600,Information Technology
+NATL,S&P 600,Financials
+NAVI,S&P 600,Financials
+NBHC,S&P 600,Financials
+NBIX,S&P 400,Health Care
+NBTB,S&P 600,Financials
+NCLH,S&P 500,Consumer Discretionary
+NDAQ,S&P 500,Financials
+NDSN,S&P 500,Industrials
+NE,S&P 600,Energy
+NEE,S&P 500,Utilities
+NEM,S&P 500,Materials
+NEO,S&P 600,Health Care
+NEOG,S&P 600,Health Care
+NEU,S&P 400,Materials
+NFG,S&P 400,Utilities
+NFLX,S&P 500,Communication Services
+NGVT,S&P 600,Materials
+NHC,S&P 600,Health Care
+NHI,S&P 600,Real Estate
+NI,S&P 500,Utilities
+NIC,S&P 600,Financials
+NJR,S&P 400,Utilities
+NKE,S&P 500,Consumer Discretionary
+NLY,S&P 400,Financials
+NMIH,S&P 600,Financials
+NNN,S&P 400,Real Estate
+NOC,S&P 500,Industrials
+NOG,S&P 600,Energy
+NOV,S&P 400,Energy
+NOVT,S&P 400,Information Technology
+NOW,S&P 500,Information Technology
+NPK,S&P 600,Industrials
+NPO,S&P 600,Industrials
+NRG,S&P 500,Utilities
+NSC,S&P 500,Industrials
+NSIT,S&P 600,Industrials
+NSP,S&P 600,Industrials
+NSSC,S&P 600,Information Technology
+NTAP,S&P 500,Information Technology
+NTCT,S&P 600,Information Technology
+NTNX,S&P 400,Information Technology
+NTRS,S&P 500,Financials
+NTST,S&P 600,Real Estate
+NUE,S&P 500,Materials
+NVDA,S&P 500,Information Technology
+NVR,S&P 500,Consumer Discretionary
+NVST,S&P 400,Health Care
+NVT,S&P 400,Industrials
+NWBI,S&P 600,Financials
+NWL,S&P 600,Consumer Discretionary
+NWN,S&P 600,Utilities
+NWS,S&P 500,Communication Services
+NWSA,S&P 500,Communication Services
+NX,S&P 600,Industrials
+NXPI,S&P 500,Information Technology
+NXRT,S&P 600,Real Estate
+NXST,S&P 400,Communication Services
+NXT,S&P 400,Industrials
+NYT,S&P 400,Communication Services
+O,S&P 500,Real Estate
+OC,S&P 400,Industrials
+ODFL,S&P 500,Industrials
+OFG,S&P 600,Financials
+OGE,S&P 400,Utilities
+OGN,S&P 600,Health Care
+OGS,S&P 400,Utilities
+OHI,S&P 400,Real Estate
+OI,S&P 600,Materials
+OII,S&P 600,Energy
+OKE,S&P 500,Energy
+OKTA,S&P 500,Information Technology
+OLED,S&P 400,Information Technology
+OLLI,S&P 400,Consumer Discretionary
+OMC,S&P 500,Communication Services
+OMCL,S&P 600,Health Care
+ON,S&P 500,Information Technology
+ONB,S&P 400,Financials
+ONTO,S&P 400,Information Technology
+OPCH,S&P 400,Health Care
+OPLN,S&P 600,Industrials
+ORA,S&P 400,Utilities
+ORCL,S&P 500,Information Technology
+ORI,S&P 400,Financials
+ORLY,S&P 500,Consumer Discretionary
+OSIS,S&P 600,Information Technology
+OSK,S&P 400,Industrials
+OSW,S&P 600,Consumer Discretionary
+OTIS,S&P 500,Industrials
+OTTR,S&P 600,Utilities
+OUT,S&P 600,Real Estate
+OVV,S&P 400,Energy
+OXY,S&P 500,Energy
+OZK,S&P 400,Financials
+P,S&P 500,Information Technology
+PAG,S&P 400,Consumer Discretionary
+PAHC,S&P 600,Health Care
+PANW,S&P 500,Information Technology
+PARR,S&P 600,Energy
+PATH,S&P 400,Information Technology
+PATK,S&P 600,Consumer Discretionary
+PAYC,S&P 400,Industrials
+PAYO,S&P 600,Financials
+PAYX,S&P 500,Industrials
+PB,S&P 400,Financials
+PBF,S&P 400,Energy
+PBH,S&P 600,Health Care
+PBI,S&P 600,Industrials
+PCAR,S&P 500,Industrials
+PCG,S&P 500,Utilities
+PCRX,S&P 600,Health Care
+PCTY,S&P 400,Industrials
+PDFS,S&P 600,Information Technology
+PEB,S&P 600,Real Estate
+PECO,S&P 600,Real Estate
+PEG,S&P 500,Utilities
+PEGA,S&P 400,Information Technology
+PEN,S&P 400,Health Care
+PENG,S&P 600,Information Technology
+PENN,S&P 600,Consumer Discretionary
+PEP,S&P 500,Consumer Staples
+PFBC,S&P 600,Financials
+PFE,S&P 500,Health Care
+PFG,S&P 500,Financials
+PFGC,S&P 400,Consumer Staples
+PFS,S&P 600,Financials
+PG,S&P 500,Consumer Staples
+PGNY,S&P 600,Health Care
+PGR,S&P 500,Financials
+PH,S&P 500,Industrials
+PHIN,S&P 600,Consumer Discretionary
+PHM,S&P 500,Consumer Discretionary
+PI,S&P 600,Information Technology
+PII,S&P 400,Consumer Discretionary
+PINS,S&P 400,Communication Services
+PIPR,S&P 600,Financials
+PJT,S&P 600,Financials
+PK,S&P 400,Real Estate
+PKG,S&P 500,Materials
+PLAB,S&P 600,Information Technology
+PLD,S&P 500,Real Estate
+PLMR,S&P 600,Financials
+PLNT,S&P 400,Consumer Discretionary
+PLTR,S&P 500,Information Technology
+PLUS,S&P 600,Information Technology
+PLXS,S&P 600,Information Technology
+PM,S&P 500,Consumer Staples
+PMT,S&P 600,Real Estate
+PNC,S&P 500,Financials
+PNFP,S&P 400,Financials
+PNR,S&P 500,Industrials
+PNW,S&P 500,Utilities
+PODD,S&P 500,Health Care
+POOL,S&P 600,Consumer Discretionary
+POR,S&P 400,Utilities
+POST,S&P 400,Consumer Staples
+POWI,S&P 600,Information Technology
+POWL,S&P 600,Industrials
+PPC,S&P 400,Consumer Staples
+PPG,S&P 500,Materials
+PPL,S&P 500,Utilities
+PPLI,S&P 600,Communication Services
+PR,S&P 400,Energy
+PRDO,S&P 600,Consumer Discretionary
+PRG,S&P 600,Financials
+PRGO,S&P 600,Health Care
+PRGS,S&P 600,Information Technology
+PRI,S&P 400,Financials
+PRIM,S&P 600,Industrials
+PRK,S&P 600,Financials
+PRKS,S&P 600,Consumer Discretionary
+PRLB,S&P 600,Industrials
+PRSU,S&P 600,Consumer Discretionary
+PRU,S&P 500,Financials
+PRVA,S&P 600,Health Care
+PSA,S&P 500,Real Estate
+PSMT,S&P 600,Consumer Staples
+PSN,S&P 400,Industrials
+PSX,S&P 500,Energy
+PTC,S&P 500,Information Technology
+PTCT,S&P 600,Health Care
+PTEN,S&P 600,Energy
+PTGX,S&P 600,Health Care
+PTON,S&P 600,Consumer Discretionary
+PVH,S&P 400,Consumer Discretionary
+PWR,S&P 500,Industrials
+PYPL,S&P 500,Financials
+PZZA,S&P 600,Consumer Discretionary
+Q,S&P 500,Information Technology
+QCOM,S&P 500,Information Technology
+QDEL,S&P 600,Health Care
+QLYS,S&P 400,Information Technology
+QNST,S&P 600,Communication Services
+QRVO,S&P 600,Information Technology
+QTWO,S&P 600,Information Technology
+R,S&P 400,Industrials
+RAL,S&P 600,Information Technology
+RAMP,S&P 600,Information Technology
+RBA,S&P 400,Industrials
+RBC,S&P 400,Industrials
+RCL,S&P 500,Consumer Discretionary
+RCUS,S&P 600,Health Care
+RDDT,S&P 500,Communication Services
+RDN,S&P 600,Financials
+RDNT,S&P 600,Health Care
+REG,S&P 500,Real Estate
+REGN,S&P 500,Health Care
+RELY,S&P 600,Financials
+RES,S&P 600,Energy
+REX,S&P 600,Energy
+REXR,S&P 400,Real Estate
+REYN,S&P 600,Consumer Staples
+REZI,S&P 600,Industrials
+RF,S&P 500,Financials
+RGA,S&P 400,Financials
+RGEN,S&P 400,Health Care
+RGLD,S&P 400,Materials
+RH,S&P 400,Consumer Discretionary
+RHI,S&P 600,Industrials
+RHP,S&P 600,Real Estate
+RIG,S&P 400,Energy
+RITM,S&P 600,Financials
+RJF,S&P 500,Financials
+RL,S&P 500,Consumer Discretionary
+RLI,S&P 400,Financials
+RMBS,S&P 400,Information Technology
+RMD,S&P 500,Health Care
+RNG,S&P 600,Information Technology
+RNR,S&P 400,Financials
+RNST,S&P 600,Financials
+ROAD,S&P 600,Industrials
+ROCK,S&P 600,Industrials
+ROG,S&P 600,Information Technology
+ROIV,S&P 400,Health Care
+ROK,S&P 500,Industrials
+ROL,S&P 500,Industrials
+ROP,S&P 500,Information Technology
+ROST,S&P 500,Consumer Discretionary
+RPM,S&P 400,Materials
+RRC,S&P 400,Energy
+RRR,S&P 600,Consumer Discretionary
+RRX,S&P 400,Industrials
+RS,S&P 400,Materials
+RSG,S&P 500,Industrials
+RSI,S&P 600,Consumer Discretionary
+RTX,S&P 500,Industrials
+RUN,S&P 600,Industrials
+RUSHA,S&P 600,Industrials
+RVTY,S&P 500,Health Care
+RXO,S&P 600,Industrials
+RYAN,S&P 400,Financials
+RYN,S&P 400,Real Estate
+SABR,S&P 600,Consumer Discretionary
+SAFE,S&P 600,Real Estate
+SAFT,S&P 600,Financials
+SAH,S&P 600,Consumer Discretionary
+SAIA,S&P 400,Industrials
+SAIC,S&P 400,Industrials
+SANM,S&P 400,Information Technology
+SARO,S&P 400,Industrials
+SBAC,S&P 500,Real Estate
+SBCF,S&P 600,Financials
+SBH,S&P 600,Consumer Discretionary
+SBRA,S&P 400,Real Estate
+SBSI,S&P 600,Financials
+SBUX,S&P 500,Consumer Discretionary
+SCHL,S&P 600,Consumer Discretionary
+SCHW,S&P 500,Financials
+SCI,S&P 400,Consumer Discretionary
+SCL,S&P 600,Materials
+SCSC,S&P 600,Information Technology
+SDGR,S&P 600,Health Care
+SEDG,S&P 600,Information Technology
+SEI,S&P 600,Energy
+SEIC,S&P 400,Financials
+SEZL,S&P 600,Financials
+SF,S&P 400,Financials
+SFBS,S&P 600,Financials
+SFM,S&P 400,Consumer Staples
+SFNC,S&P 600,Financials
+SGI,S&P 400,Consumer Discretionary
+SHAK,S&P 600,Consumer Discretionary
+SHC,S&P 400,Health Care
+SHEN,S&P 600,Communication Services
+SHO,S&P 600,Real Estate
+SHOO,S&P 600,Consumer Discretionary
+SHW,S&P 500,Materials
+SIG,S&P 600,Consumer Discretionary
+SIGI,S&P 400,Financials
+SIRI,S&P 400,Communication Services
+SITM,S&P 400,Information Technology
+SJM,S&P 500,Consumer Staples
+SKT,S&P 600,Real Estate
+SKY,S&P 600,Consumer Discretionary
+SKYD,S&P 500,Communication Services
+SKYW,S&P 600,Industrials
+SLAB,S&P 400,Information Technology
+SLB,S&P 500,Energy
+SLG,S&P 600,Real Estate
+SLGN,S&P 400,Materials
+SLM,S&P 400,Financials
+SLVM,S&P 600,Materials
+SM,S&P 600,Energy
+SMCI,S&P 500,Information Technology
+SMG,S&P 400,Materials
+SMP,S&P 600,Consumer Discretionary
+SMPL,S&P 600,Consumer Staples
+SMTC,S&P 400,Information Technology
+SNA,S&P 500,Industrials
+SNDK,S&P 500,Information Technology
+SNDR,S&P 600,Industrials
+SNEX,S&P 600,Financials
+SNPS,S&P 500,Information Technology
+SNX,S&P 400,Information Technology
+SO,S&P 500,Utilities
+SOLS,S&P 400,Materials
+SOLV,S&P 500,Health Care
+SON,S&P 400,Materials
+SONO,S&P 600,Consumer Discretionary
+SPG,S&P 500,Real Estate
+SPGI,S&P 500,Financials
+SPHR,S&P 600,Communication Services
+SPNT,S&P 600,Financials
+SPSC,S&P 600,Information Technology
+SPXC,S&P 400,Industrials
+SR,S&P 400,Utilities
+SRE,S&P 500,Utilities
+SRPT,S&P 600,Health Care
+SSB,S&P 400,Financials
+SSD,S&P 400,Industrials
+ST,S&P 400,Industrials
+STAA,S&P 600,Health Care
+STAG,S&P 400,Real Estate
+STBA,S&P 600,Financials
+STC,S&P 600,Financials
+STE,S&P 500,Health Care
+STEP,S&P 600,Financials
+STLD,S&P 500,Materials
+STRA,S&P 600,Consumer Discretionary
+STRL,S&P 400,Industrials
+STT,S&P 500,Financials
+STWD,S&P 400,Financials
+STX,S&P 500,Information Technology
+STZ,S&P 500,Consumer Staples
+SUI,S&P 400,Real Estate
+SUPN,S&P 600,Health Care
+SW,S&P 500,Materials
+SWK,S&P 500,Industrials
+SWKS,S&P 500,Information Technology
+SWX,S&P 400,Utilities
+SXI,S&P 600,Industrials
+SXT,S&P 600,Materials
+SYF,S&P 500,Financials
+SYK,S&P 500,Health Care
+SYNA,S&P 400,Information Technology
+SYY,S&P 500,Consumer Staples
+T,S&P 500,Communication Services
+TALO,S&P 600,Energy
+TBBK,S&P 600,Financials
+TDC,S&P 600,Information Technology
+TDG,S&P 500,Industrials
+TDS,S&P 600,Communication Services
+TDW,S&P 600,Energy
+TDY,S&P 500,Information Technology
+TECH,S&P 500,Health Care
+TEL,S&P 500,Information Technology
+TER,S&P 500,Information Technology
+TEX,S&P 400,Industrials
+TFC,S&P 500,Financials
+TFIN,S&P 600,Financials
+TFX,S&P 600,Health Care
+TGT,S&P 500,Consumer Staples
+TGTX,S&P 600,Health Care
+THC,S&P 400,Health Care
+THG,S&P 400,Financials
+THO,S&P 400,Consumer Discretionary
+THRM,S&P 600,Consumer Discretionary
+TILE,S&P 600,Industrials
+TJX,S&P 500,Consumer Discretionary
+TKO,S&P 500,Communication Services
+TKR,S&P 400,Industrials
+TLN,S&P 400,Utilities
+TMDX,S&P 600,Health Care
+TMO,S&P 500,Health Care
+TMP,S&P 600,Financials
+TMUS,S&P 500,Communication Services
+TNC,S&P 600,Industrials
+TNDM,S&P 600,Health Care
+TNL,S&P 400,Consumer Discretionary
+TOL,S&P 400,Consumer Discretionary
+TOST,S&P 400,Financials
+TPC,S&P 600,Industrials
+TPL,S&P 500,Energy
+TPR,S&P 500,Consumer Discretionary
+TR,S&P 600,Consumer Staples
+TREX,S&P 400,Industrials
+TRGP,S&P 500,Energy
+TRIP,S&P 600,Communication Services
+TRMB,S&P 500,Information Technology
+TRMK,S&P 600,Financials
+TRN,S&P 600,Industrials
+TRNO,S&P 600,Real Estate
+TROW,S&P 500,Financials
+TRST,S&P 600,Financials
+TRU,S&P 400,Industrials
+TRUP,S&P 600,Financials
+TRV,S&P 500,Financials
+TSCO,S&P 500,Consumer Discretionary
+TSLA,S&P 500,Consumer Discretionary
+TSN,S&P 500,Consumer Staples
+TT,S&P 500,Industrials
+TTC,S&P 400,Industrials
+TTEK,S&P 400,Industrials
+TTMI,S&P 400,Information Technology
+TTWO,S&P 500,Communication Services
+TWLO,S&P 500,Information Technology
+TXCP,S&P 400,Financials
+TXN,S&P 500,Information Technology
+TXNM,S&P 400,Utilities
+TXRH,S&P 400,Consumer Discretionary
+TXT,S&P 500,Industrials
+TYL,S&P 500,Information Technology
+UA,S&P 600,Consumer Discretionary
+UAA,S&P 600,Consumer Discretionary
+UAL,S&P 500,Industrials
+UBER,S&P 500,Industrials
+UBSI,S&P 400,Financials
+UCB,S&P 600,Financials
+UCTT,S&P 600,Information Technology
+UDR,S&P 500,Real Estate
+UE,S&P 600,Real Estate
+UFCS,S&P 600,Financials
+UFPI,S&P 400,Industrials
+UFPT,S&P 600,Health Care
+UGI,S&P 400,Utilities
+UHS,S&P 500,Health Care
+ULS,S&P 400,Industrials
+ULTA,S&P 500,Consumer Discretionary
+UMBF,S&P 400,Financials
+UNF,S&P 600,Industrials
+UNFI,S&P 600,Consumer Staples
+UNH,S&P 500,Health Care
+UNIT,S&P 600,Communication Services
+UNM,S&P 400,Financials
+UNP,S&P 500,Industrials
+UPBD,S&P 600,Consumer Discretionary
+UPS,S&P 500,Industrials
+UPWK,S&P 600,Industrials
+URBN,S&P 600,Consumer Discretionary
+URI,S&P 500,Industrials
+USB,S&P 500,Financials
+USFD,S&P 400,Consumer Staples
+USLM,S&P 600,Materials
+USPH,S&P 600,Health Care
+UTHR,S&P 400,Health Care
+UTI,S&P 600,Consumer Discretionary
+UTL,S&P 600,Utilities
+UVV,S&P 600,Consumer Staples
+V,S&P 500,Financials
+VAC,S&P 600,Consumer Discretionary
+VC,S&P 400,Consumer Discretionary
+VCEL,S&P 600,Health Care
+VCTR,S&P 600,Financials
+VCYT,S&P 600,Health Care
+VECO,S&P 600,Information Technology
+VEEV,S&P 500,Health Care
+VFC,S&P 400,Consumer Discretionary
+VGNT,S&P 600,Consumer Discretionary
+VIAV,S&P 400,Information Technology
+VICI,S&P 500,Real Estate
+VICR,S&P 400,Industrials
+VIR,S&P 600,Health Care
+VIRT,S&P 600,Financials
+VLO,S&P 500,Energy
+VLTO,S&P 500,Industrials
+VLY,S&P 400,Financials
+VMC,S&P 500,Materials
+VMI,S&P 400,Industrials
+VMRK,S&P 500,Real Estate
+VNO,S&P 400,Real Estate
+VNOM,S&P 400,Energy
+VNT,S&P 400,Information Technology
+VOYA,S&P 400,Financials
+VRRM,S&P 600,Industrials
+VRSK,S&P 500,Industrials
+VRSN,S&P 500,Information Technology
+VRT,S&P 500,Industrials
+VRTS,S&P 600,Financials
+VRTX,S&P 500,Health Care
+VSAT,S&P 600,Information Technology
+VSEC,S&P 600,Industrials
+VSH,S&P 600,Information Technology
+VSNT,S&P 600,Communication Services
+VST,S&P 500,Utilities
+VSTS,S&P 600,Industrials
+VSXY,S&P 600,Consumer Discretionary
+VTOL,S&P 600,Energy
+VTR,S&P 500,Real Estate
+VTRS,S&P 500,Health Care
+VVV,S&P 400,Consumer Discretionary
+VVX,S&P 600,Industrials
+VYLR,S&P 500,Consumer Staples
+VYX,S&P 600,Information Technology
+VZ,S&P 500,Communication Services
+WAB,S&P 500,Industrials
+WABC,S&P 600,Financials
+WAFD,S&P 600,Financials
+WAL,S&P 400,Financials
+WAT,S&P 500,Health Care
+WAY,S&P 600,Health Care
+WCC,S&P 400,Industrials
+WD,S&P 600,Financials
+WDAY,S&P 500,Information Technology
+WDC,S&P 500,Information Technology
+WDFC,S&P 600,Consumer Staples
+WEC,S&P 500,Utilities
+WELL,S&P 500,Real Estate
+WEN,S&P 600,Consumer Discretionary
+WERN,S&P 600,Industrials
+WEX,S&P 400,Financials
+WFC,S&P 500,Financials
+WFRD,S&P 400,Energy
+WGO,S&P 600,Consumer Discretionary
+WH,S&P 400,Consumer Discretionary
+WHD,S&P 600,Energy
+WHR,S&P 400,Consumer Discretionary
+WINA,S&P 600,Consumer Discretionary
+WING,S&P 400,Consumer Discretionary
+WKC,S&P 600,Energy
+WLK,S&P 400,Materials
+WLY,S&P 600,Communication Services
+WM,S&P 500,Industrials
+WMB,S&P 500,Energy
+WMG,S&P 400,Communication Services
+WMS,S&P 400,Industrials
+WMT,S&P 500,Consumer Staples
+WOR,S&P 600,Industrials
+WPC,S&P 400,Real Estate
+WRB,S&P 500,Financials
+WRBY,S&P 600,Consumer Discretionary
+WRLD,S&P 600,Financials
+WS,S&P 600,Materials
+WSBC,S&P 600,Financials
+WSC,S&P 600,Industrials
+WSFS,S&P 600,Financials
+WSM,S&P 500,Consumer Discretionary
+WSO,S&P 400,Industrials
+WST,S&P 500,Health Care
+WT,S&P 600,Financials
+WTFC,S&P 400,Financials
+WTRG,S&P 400,Utilities
+WTS,S&P 400,Industrials
+WTW,S&P 500,Financials
+WU,S&P 600,Financials
+WWD,S&P 400,Industrials
+WWW,S&P 600,Consumer Discretionary
+WY,S&P 500,Real Estate
+WYNN,S&P 500,Consumer Discretionary
+XEL,S&P 500,Utilities
+XHR,S&P 600,Real Estate
+XNCR,S&P 600,Health Care
+XOM,S&P 500,Energy
+XPEL,S&P 600,Consumer Discretionary
+XPO,S&P 400,Industrials
+XRAY,S&P 400,Health Care
+XYL,S&P 500,Industrials
+XYZ,S&P 500,Financials
+YELP,S&P 600,Communication Services
+YETI,S&P 400,Consumer Discretionary
+YOU,S&P 600,Information Technology
+YUM,S&P 500,Consumer Discretionary
+ZBH,S&P 500,Health Care
+ZBRA,S&P 500,Information Technology
+ZD,S&P 600,Communication Services
+ZION,S&P 400,Financials
+ZTS,S&P 500,Health Care
+ZWS,S&P 600,Industrials
